@@ -1,0 +1,7 @@
+{
+  "name": "Repsol Gas Finder",
+  "description": "Encuentra las gasolineras Repsol más baratas para Gasóleo A cerca de tu ubicación actual en España.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
